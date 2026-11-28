@@ -8,6 +8,18 @@ Generators were deliberately dropped as a residential offering — see
 `docs/decisions.md`; don't reintroduce the term without a deliberate
 positioning decision.
 
+**GK1 Energy is now a registered LLC (as of 2026-11-28)**: legal entity name
+is "GK1 Energy LLC," registered office / agent address is 221 Main Street,
+Suite N, Nashua, NH 03060. Footer copyright lines (`index.html`,
+`business-solar.html`, `heatpump.html`, `privacy-policy.html`) say
+"GK1 Energy LLC"; `privacy-policy.html`'s intro and Contact section carry the
+full legal name and registered-office address. Brand-facing mentions (page
+titles, hero/nav copy, `bill-geyer.vcf` ORG field, hero photo captions) were
+deliberately left as plain "GK1 Energy" — those are branding, not legal
+references, and weren't changed. The registered address was deliberately
+**not** added to the visible site footer or `bill-geyer.vcf` (Bill's call) —
+it only appears in the privacy policy's legal/contact language.
+
 Primary service area is **New England & Long Island's East End**
 (added 2026-07-31 — Bill has family/sphere-of-influence ties around
 Southold; scope covers PSEG Long Island's territory specifically, not New
