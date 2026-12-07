@@ -1,7 +1,15 @@
 # GK1 Energy Site
 
-Static marketing site for Bill Geyer / GK1 Energy — an independent energy advisor
-(solar, battery storage, heat pumps). Four hand-coded HTML pages
+Static marketing site for GK1 Energy LLC. Bill Geyer is an energy advisor
+with GK1 Energy (not owner or founder) — public brand leads with GK1
+Energy as of 2026-12-06 (see `../heat-pump-direct-mail/docs/decisions.md`
+2026-12-06 entry; that project owns this cross-project decision). This
+reverses the prior "Bill Geyer is the public brand" rule but does **not**
+touch the separate, deliberate "independent" positioning language used
+site-wide (independent of any one installer — see this file's own
+`docs/decisions.md`, e.g. the 2026-07-31 "Independent Energy Advisor"
+entry); that trust signal is untouched and still applies. Site still
+covers solar, battery storage, heat pumps. Four hand-coded HTML pages
 (`index.html`, `business-solar.html`, `privacy-policy.html`, `hello.html`),
 plus a static vCard (`bill-geyer.vcf`), no build step, no framework.
 Generators were deliberately dropped as a residential offering — see
