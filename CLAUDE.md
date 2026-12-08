@@ -148,7 +148,7 @@ live as of this note.
     `gk1.energy/hello.html` unless Bill has configured URL rewriting on the
     cPanel side (unconfirmed as of 2026-07-31). Generate QR codes against
     the `.html` URL unless/until that's verified.
-- `heatpump.html` (added 2026-10-09, **not yet uploaded**) - landing page for the North Essex County heat pump direct-mail campaign (project: `../heat-pump-direct-mail/`). `noindex`. Hero + free Heating Cost Check-Up + Mass Save / HEAT Loan / utility-rate tiles with source links + sources list. Every claim comes from `../heat-pump-direct-mail/docs/claims-register.md` (official sources only, no installer names, no NEHPA, no dollar figures for utility rates); re-check the register before each mailing and keep this page in sync. Has no form of its own: CTAs go to `index.html#contact` and keep `?ref=` (same pattern as `hello.html`). Reachable at `gk1.energy/heatpump.html` (no clean URL; static site).
+- `heatpump.html` (added 2026-10-09, **live as of 2026-12-07**) - landing page for the North Essex County heat pump direct-mail campaign (project: `../heat-pump-direct-mail/`). `noindex`. Hero + free Heating Cost Check-Up + Mass Save / HEAT Loan / utility-rate tiles with source links + sources list. Every claim comes from `../heat-pump-direct-mail/docs/claims-register.md` (official sources only, no installer names, no NEHPA, no dollar figures for utility rates); re-check the register before each mailing and keep this page in sync. Has no form of its own: CTAs go to `index.html#contact` and keep `?ref=` (same pattern as `hello.html`). Reachable at `gk1.energy/heatpump.html` (no clean URL; static site).
 - `bill-geyer.vcf` (added 2026-07-31) — vCard 3.0, downloads from
   `hello.html`. Real phone/email (already public in the site footer), plus
   `URL:https://gk1.energy/index.html#contact` so a tap on the saved
@@ -221,20 +221,38 @@ SEO/bookmarks). New sub-pages use plain description-based slugs (e.g.
   this work lives on one laptop, git push is the off-machine backup.
 - **2026-10-14 deploy:** Bill uploaded the new `index.html` (reCAPTCHA v2 +
   spam guard + regenerated Zoho embed) and confirmed the lead form,
-  alert, and visitor confirmation work live. `heatpump.html` upload status
-  is separate; ask Bill.
-- **Live site is current as of 2026-08-22.** All files through that date
-  (phone number change, "Independent Energy Advisor" trim, service-area
+  alert, and visitor confirmation work live.
+- **2026-12-07 deploy (via the `spaceship-shared-hosting-server59` MCP
+  server, not cPanel File Manager):** swept every page for the "GK1
+  Energy" → "GK1 Energy LLC" legal-wording gap. Fixed and uploaded
+  `index.html` (consent checkbox + a footer that had drifted from an
+  already-approved-but-never-deployed local commit) and `business-solar.html`
+  (same stale-footer gap). Re-synced `privacy-policy.html`, which was
+  uploaded live significantly behind local (old phone number, "Last
+  updated: July 2026", no LLC/registered-office language) — now matches
+  the current local content (new phone, full LLC legal language). Also
+  uploaded the already-pending `heatpump.html`. Checked `hello.html` and
+  `bill-geyer.vcf`; both already matched, no changes needed. Verified
+  live via `http_probe`'s `Last-Modified` headers, all dated 2026-12-07.
+- **Live site is current as of 2026-12-07.** All files through that date
+  were confirmed live and matching the repo (see the 2026-12-07 deploy
+  note above for what changed). See the earlier 2026-08-22 note below for
+  the history before that.
+  **This will go stale again the moment new changes are committed without
+  a corresponding upload** — deploys are still manual (either cPanel File
+  Manager or, as of 2026-12-07, direct file access via the
+  `spaceship-shared-hosting-server59` MCP server), and git push alone
+  does not touch the live site. Don't assume gk1.energy reflects the
+  current repo state in a future session without checking — verify via
+  `http_probe`/`fs_read` or ask Bill whether the latest changes have
+  actually been uploaded yet.
+- **2026-08-22 state (historical):** all files through that date (phone
+  number change, "Independent Energy Advisor" trim, service-area
   rewording, the business-solar space question, the lead-form success
   panel, and `.htaccess`) were uploaded via cPanel File Manager and
   confirmed working live, including a real Android-phone caching issue
   that came up after the success-panel deploy and was traced and fixed
   (see `docs/decisions.md`, ".htaccess" section, for the full story).
-  **This will go stale again the moment new changes are committed without
-  a corresponding upload** — deploys are still manual, git push alone
-  does not touch the live site. Don't assume gk1.energy reflects the
-  current repo state in a future session without checking; ask Bill
-  whether the latest changes have actually been uploaded yet.
 
 ## Contact info
 
