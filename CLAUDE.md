@@ -234,7 +234,11 @@ SEO/bookmarks). New sub-pages use plain description-based slugs (e.g.
   uploaded the already-pending `heatpump.html`. Checked `hello.html` and
   `bill-geyer.vcf`; both already matched, no changes needed. Verified
   live via `http_probe`'s `Last-Modified` headers, all dated 2026-12-07.
-- **Live site is current as of 2026-12-07.** All files through that date
+- **2026-12-29 deploy (MCP):** SMS consent changes (commit 76c8e24) to
+  `index.html`, `heatpump.html`, `privacy-policy.html`; live file hashes
+  matched the repo. Test submits with the consent box unchecked still
+  pending.
+- **Live site was current as of 2026-12-07.** All files through that date
   were confirmed live and matching the repo (see the 2026-12-07 deploy
   note above for what changed). See the earlier 2026-08-22 note below for
   the history before that.
