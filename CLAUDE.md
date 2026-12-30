@@ -148,7 +148,7 @@ live as of this note.
     `gk1.energy/hello.html` unless Bill has configured URL rewriting on the
     cPanel side (unconfirmed as of 2026-07-31). Generate QR codes against
     the `.html` URL unless/until that's verified.
-- `heatpump.html` (added 2026-10-09, **live as of 2026-12-07**) - landing page for the North Essex County heat pump direct-mail campaign (project: `../heat-pump-direct-mail/`). `noindex`. Hero + free Heating Cost Check-Up + Mass Save / HEAT Loan / utility-rate tiles with source links + sources list. Every claim comes from `../heat-pump-direct-mail/docs/claims-register.md` (official sources only, no installer names, no NEHPA, no dollar figures for utility rates); re-check the register before each mailing and keep this page in sync. Has no form of its own: CTAs go to `index.html#contact` and keep `?ref=` (same pattern as `hello.html`). Reachable at `gk1.energy/heatpump.html` (no clean URL; static site).
+- `heatpump.html` (added 2026-10-09, **live as of 2026-12-07**) - landing page for the North Essex County heat pump direct-mail campaign (project: `../heat-pump-direct-mail/`). `noindex`. Hero + free Heating Cost Check-Up + Mass Save / HEAT Loan / utility-rate tiles with source links + sources list. Every claim comes from `../heat-pump-direct-mail/docs/claims-register.md` (official sources only, no installer names, no NEHPA, no dollar figures for utility rates); re-check the register before each mailing and keep this page in sync. Has its own short form (`#leadForm`: name, phone, optional email, best time, optional text consent, reCAPTCHA) posting to the same Zoho Web-to-Lead and tokens as `index.html`, with State fixed to MA and `?ref=` carried into `LEADCF3`; regenerating the Zoho embed means re-merging both pages. A valid `hp-` ref code also logs scan/form events to Supabase. Reachable at `gk1.energy/heatpump.html` (no clean URL; static site).
 - `bill-geyer.vcf` (added 2026-07-31) — vCard 3.0, downloads from
   `hello.html`. Real phone/email (already public in the site footer), plus
   `URL:https://gk1.energy/index.html#contact` so a tap on the saved
@@ -236,8 +236,8 @@ SEO/bookmarks). New sub-pages use plain description-based slugs (e.g.
   live via `http_probe`'s `Last-Modified` headers, all dated 2026-12-07.
 - **2026-12-29 deploy (MCP):** SMS consent changes (commit 76c8e24) to
   `index.html`, `heatpump.html`, `privacy-policy.html`; live file hashes
-  matched the repo. Test submits with the consent box unchecked still
-  pending.
+  matched the repo. Test submits from both forms with the consent box
+  unchecked passed the same day.
 - **Live site was current as of 2026-12-07.** All files through that date
   were confirmed live and matching the repo (see the 2026-12-07 deploy
   note above for what changed). See the earlier 2026-08-22 note below for
