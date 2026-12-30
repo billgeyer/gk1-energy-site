@@ -2,7 +2,7 @@
 
 Static marketing site for GK1 Energy LLC. Bill Geyer is an energy advisor
 with GK1 Energy (not owner or founder) — public brand leads with GK1
-Energy as of 2026-12-06 (see `../heat-pump-direct-mail/docs/decisions.md`
+Energy as of 2026-12-06 (see `../gk1-direct-mail/docs/decisions.md`
 2026-12-06 entry; that project owns this cross-project decision). This
 reverses the prior "Bill Geyer is the public brand" rule but does **not**
 touch the separate, deliberate "independent" positioning language used
@@ -148,7 +148,7 @@ live as of this note.
     `gk1.energy/hello.html` unless Bill has configured URL rewriting on the
     cPanel side (unconfirmed as of 2026-07-31). Generate QR codes against
     the `.html` URL unless/until that's verified.
-- `heatpump.html` (added 2026-10-09, **live as of 2026-12-07**) - landing page for the North Essex County heat pump direct-mail campaign (project: `../heat-pump-direct-mail/`). `noindex`. Hero + free Heating Cost Check-Up + Mass Save / HEAT Loan / utility-rate tiles with source links + sources list. Every claim comes from `../heat-pump-direct-mail/docs/claims-register.md` (official sources only, no installer names, no NEHPA, no dollar figures for utility rates); re-check the register before each mailing and keep this page in sync. Has its own short form (`#leadForm`: name, phone, optional email, best time, optional text consent, reCAPTCHA) posting to the same Zoho Web-to-Lead and tokens as `index.html`, with State fixed to MA and `?ref=` carried into `LEADCF3`; regenerating the Zoho embed means re-merging both pages. A valid `hp-` ref code also logs scan/form events to Supabase. Reachable at `gk1.energy/heatpump.html` (no clean URL; static site).
+- `heatpump.html` (added 2026-10-09, **live as of 2026-12-07**) - landing page for the North Essex County heat pump direct-mail campaign (project: `../gk1-direct-mail/`). `noindex`. Hero + free Heating Cost Check-Up + Mass Save / HEAT Loan / utility-rate tiles with source links + sources list. Every claim comes from `../gk1-direct-mail/docs/claims-register.md` (official sources only, no installer names, no NEHPA, no dollar figures for utility rates); re-check the register before each mailing and keep this page in sync. Has its own short form (`#leadForm`: name, phone, optional email, best time, optional text consent, reCAPTCHA) posting to the same Zoho Web-to-Lead and tokens as `index.html`, with State fixed to MA and `?ref=` carried into `LEADCF3`; regenerating the Zoho embed means re-merging both pages. A valid `hp-` ref code also logs scan/form events to Supabase. Reachable at `gk1.energy/heatpump.html` (no clean URL; static site).
 - `bill-geyer.vcf` (added 2026-07-31) — vCard 3.0, downloads from
   `hello.html`. Real phone/email (already public in the site footer), plus
   `URL:https://gk1.energy/index.html#contact` so a tap on the saved
